@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio - Malak ABIDI</title>
+
+    <style>
+      /*debut du code css*/
+      :root {
+        /*declaration des var couleurs*/
+        --bg: #f7f2f8;
+        --bg-section-alt: #efe3f0;
+        --text-main: #2d0a35;
+        --primary: #4b1052;
+        --primary-dark: #2d0a35;
+        --primary-light: #b681b7;
+        --accent: #caa23d; /* doré, complémentaire du violet */
+        --white: #ffffff;
+      }
+      /* style general de la page*/
+      body {
+        font-family: "Segoe UI", Arial, sans-serif;
+        background-color: var(--bg);
+        color: var(--text-main);
+        margin: 0; /*supprimer les margin par defaut du navigateur*/
+        padding: 0; /*supp les espacements internes par defaut*/
+      }
+
+      /* Barre de navigation */
+      nav {
+        background-color: var(--primary-dark);
+        padding: 15px; /*espace interieur autour du contenu*/
+        text-align: center; /*centrer les liens horizontalement*/
+      }
+
+      nav a:hover {
+        /*effet au survol d'un lien*/
+        color: var(--accent);
+      }
+
+      nav a {
+        /*style des leins du menu*/
+        color: white;
+        text-decoration: none;
+        margin: 0 15px;
+        font-weight: bold;
+      }
+
+      /*style des titres*/
+      h1,
+      h2,
+      h3 {
+        color: var(--primary-dark);
+      }
+
+      /* Chaque section a un espace et une bordure en bas */
+      section {
+        padding: 40px 20px;
+        border-bottom: 2px solid #dddddd;
+      }
+
+      /* Image de profil*/
+      .img-profile {
+        width: 250px;
+        height: 250px;
+        border-radius: 19%;
+        
+      }
+      
+
+      /* Tableau des projets */
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 15px;
+      }
+
+      /*bordures du tableau*/
+      table,
+      th,
+      td {
+        border: 1px solid var(--primary-light);
+      }
+
+      th {
+        /*en tetes du tab*/
+        background-color: var(--primary);
+        color: var(--white);
+      }
+
+      th,
+      td {
+        /*cellules du tab*/
+        padding: 10px;
+        text-align: left;
+      }
+
+      /* Formulaire de contact */
+      .form-div {
+        border: 2px solid #2d0a35;
+        border-radius: 10px;
+        max-width: 500px;
+      }
+
+      .contact {
+        /*titre du formulaire*/
+        display: flex; /*utilisation du flexbox*/
+        justify-content: center; /*centrer le titre horizontalement*/
+        text-decoration: underline; /*souligner le titre*/
+      }
+
+      label {
+        /*etiquettes du form*/
+        display: block; /*chaque label passe a une ligne*/
+        margin: 4px 10px;
+        font-weight: bold;
+      }
+
+      /*champs du form*/
+      input,
+      select,
+      textarea {
+        width: 95%;
+        padding: 8px;
+        margin: 12px 12px;
+        box-sizing: border-box; /*inclut padding et bordure dans la largeur*/
+        resize: vertical; /*redimensionnement uniquement en vertical-hauteur-pas de largeur*/
+      }
+
+      /*bouton envoyer*/
+      button {
+        margin: 12px;
+        background-color: var(--primary);
+        color: var(--white);
+        border-radius: 4px;
+        border: none;
+        padding: 10px 20px;
+        cursor: pointer; /*curseur en forme de main*/
+        font-weight: bold;
+      }
+
+      button:hover {
+        background-color: var(
+          --primary-dark
+        ); /*couleur plus foncée -effet survol*/
+      }
+
+      /* Pied de page */
+      footer {
+        background-color: var(--primary-dark);
+        color: var(--white);
+        text-align: center;
+        padding: 15px;
+      }
+
+      /*liens du footer*/
+      footer a {
+        color: var(--accent);
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Barre de navigation avec les 5 liens demandés -->
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+      <!-- Section Home -->
+      <section id="home">
+        <h1>Bonjour, je m'appelle Malak ABIDI</h1>
+
+        <p>
+          Je suis une développeuse web débutante. Bienvenue sur mon portfolio !
+        </p>
+      </section>
+
+      <!-- Section About -->
+      <section id="about">
+        <h2>À propos de moi</h2>
+        <!-- Image de profil -->
+        <div class="profile">
+          <img 
+          class="img-profile"
+          src="image/image.png" alt="Photo de Malak ABIDI" />
+        </div>
+        <div>
+          <p>
+            Je suis étudiante en L2 informatique et mathematique à l'IFAG,
+            ALGER. J'apprends le HTML, le CSS et le JavaScript. J'aime créer des
+            sites web simples et clairs.
+          </p>
+
+          <h3>Mes compétences</h3>
+
+          <ul>
+            <li>langage C</li>
+            <li>Pascal</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Git et GitHub</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Vidéo d'apprentissage</h3>
+          <!-- Balise vidéo -->
+          <video width="320" controls>
+            <source src="assets/presentation.mp4" type="video/mp4" />
+            Ton navigateur ne supporte pas la vidéo.</video
+          ><!--il faut qu'on crée un autre dossier assets et on place la video dedans pour y acceder -->
+          <!--moi pour l'instant j'ai aucune video presentative alors je laisserai cette balise vide -->
+        </div>
+      </section>
+
+      <!-- Section Work -->
+      <section id="work">
+        <div>
+          <h2>Mes projets</h2>
+
+          <!-- Tableau des projets -->
+
+          <table>
+            <thead>
+              <tr>
+                <th>Projet</th>
+                <th>Description</th>
+                <th>Technologies</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Nexa TECH</td>
+                <td>
+                  site web d'une startup technologique specialisée dans l'IA et
+                  les solutions numériques
+                </td>
+                <td>HTML, CSS</td>
+              </tr>
+              <tr>
+                <td>programme calcul de moyenne</td>
+                <td>un programme qui calcule la moyenne de la classe</td>
+                <td>JavaScript</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Section Resumé de mon parcours -->
+      <section id="resume">
+        <div>
+          <h2>Mon parcours</h2>
+        </div>
+        <div>
+          <ul>
+            <li>
+              2026 - Étudiante en L2 mathématiques et informatique à l'IFAG
+            </li>
+            <li>2024 - Baccalauréat Algerienne scientifique</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Contact avec formulaire -->
+      <section id="contact">
+        <div class="form-div">
+          <h2 class="contact">Me contacter</h2>
+
+          <form action="#" method="post">
+            <label for="name">Nom :</label>
+            <input type="text" id="name" name="name" required />
+
+            <label for="email">Email :</label>
+            <input type="email" id="email" name="email" required />
+
+            <label for="subject">Sujet :</label>
+            <select id="subject" name="subject">
+              <option value="job">Offre d'emploi</option>
+              <option value="project">Projet</option>
+              <option value="other">Autre</option>
+            </select>
+
+            <label for="message">Message :</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <div class="bouton-submit">
+              <button type="submit">Envoyer</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+      <div>
+        <p>&copy; 2026 Malak ABIDI</p>
+      </div>
+      <div>
+        <p>
+          <a href="https://github.com/malakabidi3307-collab" target="_blank"
+            >GitHub</a
+          >
+          |<!--le lien va s'ouvrir dans un nouvel onglet grace a target blank-->
+          <a href="mailto:malakabidi3307@gmail.com">Email</a
+          ><!--j'ai utilisé mailto pour ouvrir le logiciel de messagerie dés qu'on clique-->
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
